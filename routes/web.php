@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AdminMaterialController;
 use App\Http\Controllers\AdminQuizController;
+use App\Http\Controllers\AdminQuizResultController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\MaterialController;
 use App\Http\Controllers\QuizController;
@@ -29,6 +30,7 @@ Route::middleware('auth')->group(function () {
             Route::delete('/materials/{material}', [AdminMaterialController::class, 'destroy'])->name('materials.destroy');
 
             Route::get('/quizzes', [AdminQuizController::class, 'index'])->name('quizzes.index');
+            Route::get('/quizzes/results', [AdminQuizResultController::class, 'index'])->name('quizzes.results');
             Route::post('/quizzes', [AdminQuizController::class, 'store'])->name('quizzes.store');
             Route::get('/quizzes/{quiz}/edit', [AdminQuizController::class, 'edit'])->name('quizzes.edit');
             Route::put('/quizzes/{quiz}', [AdminQuizController::class, 'update'])->name('quizzes.update');
