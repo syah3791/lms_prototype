@@ -15,4 +15,11 @@ class MaterialController extends Controller
             'materials' => $materials,
         ]);
     }
+
+    public function show(Material $material)
+    {
+        return Inertia::render('MaterialDetail', [
+            'material' => $material,
+        ]);
+    }
 }

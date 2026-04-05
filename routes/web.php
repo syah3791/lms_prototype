@@ -14,6 +14,7 @@ Route::middleware('auth')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
     Route::get('/materials', [MaterialController::class, 'index'])->name('materials');
+    Route::get('/materials/{material}', [MaterialController::class, 'show'])->name('materials.show');
 
     Route::get('/quiz', [QuizController::class, 'list'])->name('quiz.list');
     Route::get('/quiz/{quiz}', [QuizController::class, 'index'])->name('quiz');

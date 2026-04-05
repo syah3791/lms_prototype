@@ -29,7 +29,7 @@
                         >
                             Quiz
                         </Link>
-                        <div v-if="isAdmin" class="relative">
+                        <div v-if="isAdmin" class="relative flex">
                             <button
                                 @click="adminMenuOpen = !adminMenuOpen"
                                 class="inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium"
@@ -56,7 +56,7 @@
                             </button>
                             <div
                                 v-if="adminMenuOpen"
-                                class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg py-1 z-10"
+                                class="absolute left-0 mt-12 w-48 bg-white rounded-md shadow-lg py-1 z-10"
                             >
                                 <Link
                                     href="/admin/materials"
